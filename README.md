@@ -7,13 +7,12 @@
 
 ## Démarrage
 
-- Cloner le projet et créer votre branche ou télécharger le code et créer votre projet dans Github
+- Forker le projet dans votre espace Github
 - Il est nécessaire de travailler sur du code sous gestion de version git avec Github
 
 ## Ressources
 
-Un fichier "product-requirements.md" est disponible dans le répertoire "docs/specifications" pour comprendre la solution
-Des exemples de prompts sont disponibles dans le répertoire "docs/prompts"
+Un fichier "product-requirements.md" est disponible dans le répertoire "docs" pour comprendre la solution
 
 ## Objectifs
 
@@ -92,13 +91,12 @@ Vous pouvez déployer Azure Databricks Service dans Azure
 
 ## Getting Started
 
-- Clone the project and create your branch, or download the code and create your repository on GitHub.
+- Fork the project in your GitHub workspace.
 - Work on code under Git version control with GitHub.
 
 ## Resources
 
-A "product-requirements.md" file is available in the "docs/specifications" directory to understand the solution.
-Prompt examples are available in the "docs/prompts" directory.
+A "product-requirements.md" file is available in the "docs" directory to understand the solution.
 
 ## Goals
 
